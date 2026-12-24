@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project/ImGuiTest.vcxproj" Id="853b1271-24c6-4227-b1ea-b952f54676c2" />
+</Solution>
